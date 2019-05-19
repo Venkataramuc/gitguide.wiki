@@ -6,7 +6,7 @@ Welcome to the gitguide wiki!
     git commit -a -m "added new files" # add and commit
     git log
     git log -1 or -2 or -3
-git reflog
+    git reflog
     git cat-file -p <commit hascode> # content of the hashcode or file
     git cat-file -t <commit hascode> # type of git object
     git count-objects
